@@ -1,0 +1,45 @@
+{
+  "name": "expense-splitter-frontend",
+  "version": "1.0.0",
+  "description": "Expense Splitter Frontend (Quasar)",
+  "productName": "Expense Splitter",
+  "author": "",
+  "private": true,
+  "scripts": {
+    "dev": "quasar dev",
+    "build": "quasar build",
+    "build:android": "quasar build -m android",
+    "lint": "eslint --ext .js,.ts,.vue ./"
+  },
+  "dependencies": {
+    "@quasar/extras": "^1.16.4",
+    "axios": "^1.6.2",
+    "core-js": "^3.32.2",
+    "quasar": "^2.14.1",
+    "vue": "^3.3.8",
+    "vue-router": "^4.2.5"
+  },
+  "devDependencies": {
+    "@quasar/app-vite": "^1.3.2",
+    "@quasar/eslint-config": "^0.0.24",
+    "eslint": "^8.52.0",
+    "eslint-plugin-vue": "^9.18.1"
+  },
+  "browserslist": [
+    "last 10 Chrome versions",
+    "last 10 Firefox versions",
+    "last 4 Edge versions",
+    "last 7 Safari versions",
+    "last 8 Android versions",
+    "last 8 ChromeAndroid versions",
+    "last 8 FirefoxAndroid versions",
+    "last 10 iOS versions",
+    "last 5 Opera versions"
+  ],
+  "engines": {
+    "node": ">= 16.0.0",
+    "npm": ">= 8.0.0",
+    "yarn": ">= 1.21.0"
+  }
+}
+
